@@ -300,5 +300,11 @@
       "done": true,
       "offset": 20
     }
+  },
+  "2026-12-01": {
+    "out": {
+      "done": true,
+      "offset": 26
+    }
   }
 }
